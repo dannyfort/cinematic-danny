@@ -1,5 +1,7 @@
 # 🎬 cinematic-da
 
+![cinematic-da](./assets/social-preview.jpg)
+
 **A Claude Code skill that builds photorealistic art direction from real film stills — not from a model's imagination.**
 
 Instead of asking an AI to *invent* a cinematic look, `cinematic-da` sources stills from real, actually-filmed movies, cleans them into empty plates, and locks every new generated angle to that reference's lighting, lens and color grade. Consistency comes from cinema, not from the model.
